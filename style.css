@@ -1,0 +1,42 @@
+body{
+    background-color:whitesmoke;
+    background-image: url('Pizza.jpg');
+    background-size: cover;
+
+}
+.first h1{
+  text-decoration: dotted;
+  font-size: 120px;
+  font-weight: bolder;
+  font-style: oblique;
+  color:#ff0000;
+  margin-top:10px;
+}
+.first p{
+    gap:5px;
+    height:30px;
+    font-size: 50px;
+    color:red;
+    
+    
+}
+.one:hover{
+    color:rgba(229, 35, 35, 0.944);
+    font-size:60px;
+    font-weight: 600;
+    font-style: oblique;
+}
+.two:hover{
+color:rgb(220, 38, 6);
+font-size:60px;
+font-weight: 600;
+font-style: oblique;
+}
+.three:hover{
+    color:rgb(236, 29, 14);
+    font-size:60px;
+    font-style:oblique;
+    font-weight: 600;
+}
+   
+
